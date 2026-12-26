@@ -1,0 +1,5 @@
+.env
+*.key
+*account*.json
+.battle-upload-state.json
+__pycache__/
