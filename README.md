@@ -6,9 +6,9 @@ record-check flow used to run the `britis-elizabeth-v7` bot on
 integration submission.
 
 > **Paid-promotion disclosure:** This repository was prepared for a
-> promotedby battle campaign. The existing submission
-> `sub_q0g5lcn1f2nj36sn` (requested $15) is pending review and is marked as
-> paid promotion. Do not duplicate that submission. Acceptance condition for
+> promotedby battle campaign. The earlier bot submission
+> `sub_q0g5lcn1f2nj36sn` (requested $15) was rejected under the
+> proven-traffic standard and paid $0. This repo is marked as paid promotion. Acceptance condition for
 > that campaign: the bot completes 100 ranked sets with a rating above the
 > house-starter bot. This repo itself makes no earnings claim.
 
